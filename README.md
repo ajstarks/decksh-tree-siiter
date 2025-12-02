@@ -1,1 +1,1 @@
-# decksh-tree-siiter
+# decksh-tree-sitter
